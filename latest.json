@@ -1,8 +1,8 @@
 {
   "app_name": "RichNetWatch",
-  "version": "1.1.0",
-  "download_url": "https://github.com/YhawRichie/RichNetWatch-Releases/releases/download/v1.1.0/RichNetWatch-Setup-1.1.0.exe",
-  "sha256": "F5F6B4FA252EB6C0EFE4365CF33ADAABAF513069DCC7A1FE49764E9F941E2147",
-  "release_notes": "Improved live capture performance, application responsiveness, capture stability and Npcap detection.",
+  "version": "2.0.0",
+  "download_url": "https://github.com/YhawRichie/RichNetWatch-Releases/releases/download/v2.0.0/RichNetWatch-Setup-2.0.0.exe",
+  "sha256": "F077AC867F44E1E3DC8F39A8BD8D81C0CB3F72D96F36FC8F64BEE3D1EDC26C6F",
+  "release_notes": "RichNetWatch 2.0 introduces Connection Monitor, Network Alerts, Network Diagnostics, Network Interfaces, Network Discovery, Network Topology and Network Utilities. Includes improved packet capture, packet inspection, traffic analytics, capture history, reporting and an enhanced desktop interface.",
   "minimum_version": "1.0.0"
 }
