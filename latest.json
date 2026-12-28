@@ -2,7 +2,7 @@
   "app_name": "RichNetWatch",
   "version": "2.0.0",
   "download_url": "https://github.com/YhawRichie/RichNetWatch-Releases/releases/download/v2.0.0/RichNetWatch-Setup-2.0.0.exe",
-  "sha256": "F077AC867F44E1E3DC8F39A8BD8D81C0CB3F72D96F36FC8F64BEE3D1EDC26C6F",
-  "release_notes": "RichNetWatch 2.0 introduces Connection Monitor, Network Alerts, Network Diagnostics, Network Interfaces, Network Discovery, Network Topology and Network Utilities. Includes improved packet capture, packet inspection, traffic analytics, capture history, reporting and an enhanced desktop interface.",
-  "minimum_version": "1.0.0"
+  "sha256": "FC425486E6BDABC2AE8B348E1450EA003273115CF9D7148DB6A88FA716359D63",
+  "minimum_version": "1.0.0",
+  "release_notes": "Updated 2.0.0 build with path health checks, benchmarks, Wi-Fi analysis, SNMPv3 monitoring, a network digital twin, packet journeys, visual replay, session comparisons, PDF reports and presentation mode. Local IDS monitoring requires Suricata. Live capture requires Npcap. Unsigned Windows x64 installer (178.27 MiB)."
 }
