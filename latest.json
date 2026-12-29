@@ -2,7 +2,7 @@
   "app_name": "RichNetWatch",
   "version": "2.0.0",
   "download_url": "https://github.com/YhawRichie/RichNetWatch-Releases/releases/download/v2.0.0/RichNetWatch-Setup-2.0.0.exe",
-  "sha256": "FC425486E6BDABC2AE8B348E1450EA003273115CF9D7148DB6A88FA716359D63",
+  "sha256": "9920FF35F2CCB7E50BDD6FDA6B3F23A84D10D66C7C28EA8BF21410F840CE94C2",
   "minimum_version": "1.0.0",
-  "release_notes": "Updated 2.0.0 build with path health checks, benchmarks, Wi-Fi analysis, SNMPv3 monitoring, a network digital twin, packet journeys, visual replay, session comparisons, PDF reports and presentation mode. Local IDS monitoring requires Suricata. Live capture requires Npcap. Unsigned Windows x64 installer (178.27 MiB)."
+  "release_notes": "Updated Windows x64 installer (178.29 MiB). Complete setup checks for Npcap and Suricata. Standard setup requires Npcap only. Install dependencies separately using the official links. Network Alerts now shows component status and lets you check again after installation. Suricata is required for local live IDS and offline rule tests. External EVE logs and classroom examples remain available without it. This build retains path health, benchmarks, Wi-Fi analysis, SNMPv3 monitoring, Digital Twin, Packet Journey, replay, session comparisons, PDF reports and presentation mode. Earlier 2.0.0 users can install this update manually."
 }
